@@ -8,7 +8,7 @@ For my bachelor's thesis, written during a cybersecurity internship at UNIVPM, I
 
 ## Projects
 
-- [eth-adam](https://github.com/BlockchainzGurus/eth-adam): team project for the Software Security & Blockchain course, in progress. The system analyzes a GitHub repository (SBOM, SAST, DAST, LLM review) and records a certificate of the result on a private Hyperledger Besu blockchain.
+- [eth-adam](https://github.com/BlockchainzGurus/eth-adam): team project for the Software Security & Blockchain course. The system analyzes a GitHub repository (SBOM, SAST, DAST, LLM review) and records a certificate of the result on a private Hyperledger Besu blockchain.
 - [MORPHEUS](https://github.com/decinquenicola/MORPHEUS): route planner for astronaut walks on Mars, built at the NASA Space Apps Challenge 2026. Uses NASA orbital data of Jezero crater and OR-Tools to choose where to go within oxygen, slope and radiation limits.
 - [DriveAPP](https://github.com/decinquenicola/DriveAPPKotlin): app for driving school students, written twice, in Kotlin ([Android](https://github.com/decinquenicola/DriveAPPKotlin)) and Flutter ([cross-platform](https://github.com/decinquenicola/DriveAPPDart)).
 - [BFMC27_Parking](https://github.com/decinquenicola/BFMC27_Parking): course project developed to support the UNIVPM team in the Bosch Future Mobility Challenge. Autonomous parallel parking for their 1:10 scale car (ROS 2, Jetson Orin Nano, LiDAR, bird's-eye camera): slot detection on an occupancy grid, maneuver planning and execution on the real car.
