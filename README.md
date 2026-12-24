@@ -8,6 +8,7 @@ For my bachelor's thesis, written during a cybersecurity internship at UNIVPM, I
 
 ## Projects
 
+- [Galvatore](https://github.com/decinquenicola/galvatore): personal project that continues my bachelor's thesis, at an early stage. A security layer for LLM agents that control physical hardware: a Rust proxy on the PC will check every tool call against explicit rules, and the STM32 firmware will refuse unsafe commands on its own, even if the PC is compromised.
 - [eth-adam](https://github.com/BlockchainzGurus/eth-adam): team project for the Software Security & Blockchain course, in progress. The system analyzes a GitHub repository (SBOM, SAST, DAST, LLM review) and records a certificate of the result on a private Hyperledger Besu blockchain.
 - [MORPHEUS](https://github.com/decinquenicola/MORPHEUS): route planner for astronaut walks on Mars, built at the NASA Space Apps Challenge 2026. Uses NASA orbital data of Jezero crater and OR-Tools to choose where to go within oxygen, slope and radiation limits.
 - [DriveAPP](https://github.com/decinquenicola/DriveAPPKotlin): app for driving school students, written twice, in Kotlin ([Android](https://github.com/decinquenicola/DriveAPPKotlin)) and Flutter ([cross-platform](https://github.com/decinquenicola/DriveAPPDart)).
