@@ -33,4 +33,4 @@ Outside of code I like photography, video editing and live audiovisual shows.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/decinquenicola) · nicola.decinque@outlook.it
+[LinkedIn](https://www.linkedin.com/in/decinquenicola)
